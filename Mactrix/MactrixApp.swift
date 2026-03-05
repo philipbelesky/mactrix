@@ -12,7 +12,7 @@ struct MactrixApp: App {
         WindowGroup(id: "main") {
             MainView()
         }
-        .windowToolbarStyle(.unifiedCompact)
+        .windowToolbarStyle(.unified)
         .environment(appState)
         .commands {
             AppCommands()
