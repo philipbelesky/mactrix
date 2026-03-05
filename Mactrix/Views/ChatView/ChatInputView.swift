@@ -131,7 +131,9 @@ struct ChatInputView: View {
                 .lineLimit(nil)
                 .scrollContentBackground(.hidden)
                 .background(.clear)
-                .padding(10)
+                .padding(.vertical, 8)
+                .padding(.horizontal, 14)
+                .tint(.blue)
                 .disabled(!isDraftLoaded)  // avoid inputs until we've tried to load a draft
         }
         .font(.system(size: .init(fontSize)))
@@ -143,11 +145,11 @@ struct ChatInputView: View {
                     }
             }
         )
-        .cornerRadius(4)
+        .cornerRadius(20)
         .lineSpacing(2)
         .frame(minHeight: 20)
         .overlay(
-            RoundedRectangle(cornerRadius: 4)
+            RoundedRectangle(cornerRadius: 20)
                 .stroke(Color(NSColor.separatorColor), lineWidth: 1)
         )
         // .shadow(color: .black.opacity(0.1), radius: 4)
