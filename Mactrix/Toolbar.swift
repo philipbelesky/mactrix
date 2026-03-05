@@ -25,11 +25,6 @@ struct ToolbarViewModifier: ViewModifier {
                 .help("Show Threads")
                 .disabled(windowState.selectedRoomId == nil)
 
-                if !windowState.inspectorVisible {
-                    HStack {
-                        Divider()
-                    }
-                }
             }
     }
 }
